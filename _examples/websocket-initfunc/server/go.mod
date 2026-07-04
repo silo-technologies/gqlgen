@@ -1,6 +1,6 @@
 module github.com/gqlgen/_examples/websocket-initfunc/server
 
-go 1.20
+go 1.25.0
 
 require (
 	github.com/99designs/gqlgen v0.17.45
@@ -16,5 +16,5 @@ require (
 	github.com/hashicorp/golang-lru/v2 v2.0.7 // indirect
 	github.com/mitchellh/mapstructure v1.5.0 // indirect
 	github.com/sosodev/duration v1.2.0 // indirect
-	golang.org/x/net v0.24.0 // indirect
+	golang.org/x/net v0.55.0 // indirect
 )
